@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="166" viewBox="0 0 360 166" font-family="Arial, sans-serif" fill="#121b26" text-anchor="middle">
+  <title>PLERIO — RNA abundance and protein binding models</title>
+  <desc>Both transcripts bind the protein, but only the more abundant transcript produces a clear eCLIP peak. The right panel contrasts models for one protein with a model that takes different proteins as inputs. Adapted from Rybakov et al., Figure 1, doi:10.3390/ijms27031192, CC BY 4.0.</desc>
+  <defs>
+    <radialGradient id="protein"><stop stop-color="#c250b3"/><stop offset="1" stop-color="#ff866b"/></radialGradient>
+    <g id="transcripts" stroke="currentColor" fill="none" stroke-width="2.6" stroke-linecap="round">
+      <path d="M-12 -4q6-7 12-2t12-2M-12 3q6-7 12-2t12-2M-12 10q6-7 12-2t12-2"/>
+    </g>
+    <g id="bound">
+      <path d="M-4-12C5-11 10-4 3-3C-1-2 0 3 6 0C11-2 8 4 9 6C11 12 3 12 1 11C-6 14-6 9-9 7C-12 4-6-4-4-6Z" fill="url(#protein)" stroke="#262132" stroke-width="1.25"/>
+      <path d="M-15 6Q-10-6-4-2T12-5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g id="fold" stroke="#1b2533" stroke-width="1.45" stroke-linejoin="round">
+      <path d="M-6 10C-18 6-4 3-6 5C-18 0-5-3-6-1C-18-6-5-9-5-7Q-4-15 6-9L5-4" fill="none" stroke="#702ea4" stroke-width="2.6"/>
+      <path d="M2-8L9-5 4 6 7 7-3 12-6 2-3 3Z" fill="#5acc6b"/>
+    </g>
+    <g id="sheet" stroke="#1b2533" stroke-width="1.35" stroke-linejoin="round" fill="#5acc6b">
+      <path d="M-9-6Q-3-14 3-7M-2 7Q5 14 9 5" fill="none"/>
+      <path d="M-10-8H-5V3H-3L-7.5 10-12 3H-10ZM0 8V-3H-2L2.5-10 7-3H5V8ZM8-7H12V2H14L10 9 6 2H8Z"/>
+    </g>
+    <g fill="none" stroke="#e4373b" stroke-linecap="round" stroke-width="1.65" id="rna1">
+      <path d="M-16 7L-10 3C-19-3-13-11-7-8C-1-5-4 0-6 1Q0 6 4 1T16-4M-13-6L-7 0M-10-8L-5-3M-1 3L1 8M4 1L8 4M8-3L12 0"/>
+    </g>
+    <g fill="none" stroke="#e4373b" stroke-linecap="round" stroke-width="1.65" id="rna2">
+      <path d="M-16-5Q-10 7 0 2T12 1Q16 6 10 7L-8 7M-11 2L-10-3M-6 3L-5-2M-2 3L0 7M3 1L5 7M8 0L10 7"/>
+    </g>
+    <path id="arrow" d="M0-1H25V-4L32 0 25 4V1H0Z" fill="#394554"/>
+  </defs>
+
+  <path d="M178 8V158M187 83H352" stroke="#a9bad0" stroke-dasharray="3 3"/>
+  <g font-size="15" font-weight="bold">
+    <text x="41" y="17">Gene A</text><text x="131" y="17">Gene B</text>
+    <text x="269" y="19">Single-protein model</text>
+    <text x="269" y="101">Multi-protein model</text>
+  </g>
+
+  <path fill="#ba3135" d="M28 38V29H45V26L55 30.5 45 35V32H31V38Z"/>
+  <path fill="#28aeee" d="M115 38V27H135V23L149 29.5 135 36V32H121V38Z"/>
+  <path d="M7 38H168" stroke="#20252d" stroke-width="2"/>
+  <g color="#ba3135">
+    <use href="#transcripts" x="41" y="54"/>
+    <use href="#bound" x="41" y="87"/>
+  </g>
+  <g color="#23a8ec">
+    <use href="#transcripts" x="89" y="54"/><use href="#transcripts" x="121" y="54"/><use href="#transcripts" x="153" y="54"/>
+    <use href="#bound" x="89" y="87"/><use href="#bound" x="121" y="87"/><use href="#bound" x="153" y="87"/>
+  </g>
+  <g stroke="#243449" stroke-width="1">
+    <path fill="#be3438" d="M13 131v-4h8v4h8v-3h8v3h8v-5h8v5h8v-2h8v2Z"/>
+    <path fill="#2ab4f5" d="M85 131v-3h8v-5h8v-8h8v-12h8v14h8v-9h8v11h8v5h8v4h8v3Z"/>
+  </g>
+  <path d="M7 132H168" stroke="#20252d" stroke-width="2"/>
+  <g font-size="14.5"><text x="41" y="153">No peak</text><text x="124" y="153">eCLIP peak</text></g>
+
+  <use href="#fold" transform="translate(207 51) scale(1.48)"/>
+  <path d="M226 48C248 48 247 36 266 36M226 55C248 55 247 68 266 68" fill="none" stroke="#394554" stroke-width="1.9"/>
+  <path d="M264 32L272 36 264 40ZM264 64L272 68 264 72Z" fill="#394554"/>
+  <use href="#rna1" x="294" y="36"/><use href="#rna2" x="294" y="67"/>
+  <use href="#fold" x="209" y="119"/><use href="#sheet" x="209" y="147"/>
+  <g font-size="18"><text x="235" y="125">+</text><text x="235" y="153">+</text></g>
+  <use href="#rna1" x="263" y="119"/><use href="#rna2" x="263" y="147"/>
+  <use href="#arrow" x="284" y="119"/><use href="#arrow" x="284" y="147"/>
+  <g font-weight="bold" font-size="15">
+    <g fill="#cf3035"><text x="336" y="41">YES</text><text x="336" y="124">YES</text></g>
+    <g fill="#7250cf"><text x="336" y="72">NO</text><text x="336" y="152">NO</text></g>
+  </g>
+</svg>

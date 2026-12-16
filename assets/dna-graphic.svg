@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="166" viewBox="0 0 360 166" font-family="Arial, sans-serif" fill="#121b26" text-anchor="middle">
+  <title>DNA inpainting</title>
+  <desc>The eight masked bases are filled in. The sequence on either side stays unchanged.</desc>
+  <defs>
+    <g id="strand">
+      <path d="M12 0H348V32H12Z" fill="#e5eeff" stroke="#4979ef" stroke-width="1.5"/>
+      <g font-family="monospace" font-size="21">
+        <text x="32.5" y="23" letter-spacing="4">GA</text>
+        <text x="273" y="23" letter-spacing="5">TAGA…TAT</text>
+      </g>
+    </g>
+  </defs>
+  <g font-size="17" font-weight="bold">
+    <text x="180" y="22">Masked sequence</text>
+    <text x="180" y="155">Inpainted sequence</text>
+  </g>
+  <use href="#strand" y="32"/>
+  <use href="#strand" y="102"/>
+  <path d="M49 32H198V64H49Z" fill="#fff7eb" stroke="#f57608" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M49 102H198V134H49Z" fill="#ffe2c1" stroke="#f57608" stroke-width="2"/>
+  <g font-family="monospace" font-weight="bold">
+    <text x="126" y="62" fill="#f57608" font-size="25" letter-spacing="3.5">********</text>
+    <text x="126" y="125" fill="#b44d00" font-size="21" letter-spacing="5.5">ACCGTTAA</text>
+  </g>
+  <path d="M12 70V96M348 70V96" fill="none" stroke="#8098c3" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <path d="M122 70h3v17h6l-7.5 10-7.5-10h6Z"/>
+</svg>

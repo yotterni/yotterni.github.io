@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="82" viewBox="0 0 154 82">
+  <title>LLM speculative decoding — DFlash training attention</title>
+  <desc>Blue shows the available context. Each block attends to its own anchor and three masked tokens. White cells are hidden. Adapted from Figure 4 of DFlash, https://arxiv.org/abs/2602.06036.</desc>
+  <defs>
+    <pattern id="grid" width="7.5" height="6.5" patternUnits="userSpaceOnUse">
+      <path d="M0 6.5V0H7.5" stroke="white" stroke-width="2" fill="none"/>
+    </pattern>
+    <g id="block">
+      <path d="M0 0H30V26H0Z" fill="#ffbe7c"/>
+      <path d="M0 0H7.5V26H0Z" fill="#ff7900"/>
+      <path d="M0 0H30V26H0Z" fill="url(#grid)" stroke="#ef7100" stroke-width="2.1"/>
+    </g>
+  </defs>
+  <g transform="translate(4 2)" stroke-linejoin="round">
+    <g stroke="#8599b3" stroke-width="1.75" fill="#f3f6fb">
+      <path d="M0 0H45V78H0ZM30 0V26H45M37.5 0V26"/>
+      <path d="M56 0H146V78H56ZM86 0V78M116 0V78M56 26H146M56 52H146"/>
+    </g>
+    <path d="M0 0H30V26H37.5V52H45V78H0Z" fill="#4981ff"/>
+    <path d="M0 0H30V26H37.5V52H45V78H0Z" fill="url(#grid)" stroke="#2862df" stroke-width="2"/>
+    <path d="M0 26H30M0 52H37.5" stroke="#2862df" stroke-width="2"/>
+    <use href="#block" x="56"/><use href="#block" x="86" y="26"/><use href="#block" x="116" y="52"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Blue electric guitar</title>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="-10" y1="-6" x2="11" y2="4">
+      <stop stop-color="#65b7ff"/>
+      <stop offset=".46" stop-color="#337ef5"/>
+      <stop offset="1" stop-color="#102c60"/>
+    </linearGradient>
+    <radialGradient id="finish" cx=".49" cy=".62" r=".58">
+      <stop stop-color="#519df7"/>
+      <stop offset=".53" stop-color="#2469c6"/>
+      <stop offset=".85" stop-color="#133a73"/>
+      <stop offset="1" stop-color="#0b1c36"/>
+    </radialGradient>
+    <path id="body" d="M-3.1 3.8C-8.3 6.7-12.1 1-12.9-4.1Q-13.6-6.2-15-3.8C-20.2 4.9-11.4 10.1-13.4 16.3C-14.9 21-19.8 26-15.5 31.7C-12.6 35.6-6.3 36.3 0 36.3C8.6 36.3 17.4 34.8 17.1 26.7C16.9 20.9 11.6 16.6 12.6 11.6C13.3 8 15.9 5.2 13.9 1Q12.7-1 11.9 1C10.7 5.5 7.3 10.6 3.2 7.6Z"/>
+    <path id="neck" d="M-3.4 9L-2.55-24L-4.8-27L-1.6-38Q-.5-41.3 2-38.4L3.8-29.1L2.55-24L3.4 9Z"/>
+  </defs>
+  <g transform="translate(34 30) rotate(45) scale(.79 .91)" stroke-linejoin="round" stroke-linecap="round">
+    <g fill="#101929" stroke="url(#rim)" stroke-width="6.4">
+      <use href="#body"/><use href="#neck"/>
+    </g>
+    <use href="#body" fill="url(#finish)" stroke="#09162a" stroke-width="1.4"/>
+    <use href="#neck" fill="#121b2c" stroke="#09162a" stroke-width="1.2"/>
+    <path d="M-3-37h-1.5M-4-33h-1.5M-5-29h-1.5" stroke="#8095ad" stroke-width="1.9"/>
+    <path d="M-2-24H2M-2-18H2M-2-12H2M-2-7H2M-2.4-2H2.4M-2.4 2H2.4M-2.5 6H2.5" stroke="#b1bac8" stroke-width=".95"/>
+    <path d="M0-24V26" stroke="#fdf2d5" stroke-width=".7" opacity=".8"/>
+    <path d="M-4 11H4M-4 15H4" stroke="#081121" stroke-width="2.5"/>
+    <rect x="-5.5" y="18" width="11" height="4.3" rx="1" fill="#0b1423"/>
+    <path d="M-4 25.8H4L8 16" stroke="#ebf5ff" stroke-width="1.55" fill="none"/>
+    <path d="M-4 25.8H4" stroke="white" stroke-width="3.3"/>
+    <circle cx="10.1" cy="24" r="1.55" fill="white"/>
+    <circle cx="7.5" cy="20" r="1.25" fill="white"/>
+  </g>
+</svg>
