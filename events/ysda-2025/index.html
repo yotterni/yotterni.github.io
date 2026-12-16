@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YSDA Summer School 2025 — Arsenii Rybakov</title><meta name="description" content="Moscow, Russia · SVD-based transformer compression at the Summer School on Federated Learning and Optimization.">
+<link rel="stylesheet" href="../../assets/style.css"><script defer src="../../assets/art.js"></script></head>
+<body><header><a class="brand" href="../../" aria-label="Arsenii Rybakov home"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M3 32C3 9 29 27 29 4M3 4C3 27 29 9 29 32M6 9H26M6 27H26M10 13H22M10 23H22"/></svg>Arsenii Rybakov</a><nav><a href="../.././" >Home</a><a href="../../papers/" >Papers</a><a href="../../events/" aria-current="page">Events</a></nav></header>
+<main><article class="article"><a class="back" href="../">← All events</a><div class="meta">Aug 2025</div><h1>YSDA Summer School 2025</h1>
+<h2>Federated Learning and Optimization</h2>
+<p>August 2025 · Yandex School of Data Analysis, Moscow, Russia</p>
+<p class="lead">My project explored how much we can shrink a transformer’s weight matrices while preserving the model’s performance.</p>
+<h2>SVD-based compression of transformers</h2>
+<p>In federated learning, participants train a shared model on local data. Exchanging large model updates can take up much of the available bandwidth. One way to reduce that cost is to represent a large matrix with two smaller ones.</p>
+<p>Singular value decomposition (SVD) breaks a matrix into a sum of simpler matrices. Keeping the terms with the largest singular values gives a compact approximation of the original.</p>
+<h2>What does that save?</h2>
+<p>For example, a 1,024 × 1,024 matrix holds just over a million numbers. A rank-128 approximation can store the same dimensions using two smaller matrices with 262,144 numbers in total. That cuts storage by 75% at the same precision. The trade-off is how much accuracy the model loses when we discard the remaining components.</p>
+</article></main><footer><span>© 2026 Arsenii Rybakov</span><a href="mailto:yotterni@gmail.com">yotterni@gmail.com ↗</a></footer></body></html>
